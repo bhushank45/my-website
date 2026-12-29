@@ -1,3 +1,19 @@
+body {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    min-height: 100vh;
+}
+
+.main-content {
+    flex: 1;
+    margin: 0 auto;
+    max-width: 1200px;
+    padding: 48px 24px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
 .site-header {
     background-color: #ffffff;
     border-bottom: 1px solid #e5e7eb;
@@ -34,6 +50,18 @@
 
 .navbar-links a:hover {
     color: #2563eb;
+}
+
+.site-footer {
+    border-top: 1px solid #e5e7eb;
+    color: #6b7280;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.site-footer p {
+    margin: 0;
+    padding: 16px 24px;
 }
 
 @media (max-width: 767px) {
